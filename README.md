@@ -9,6 +9,7 @@
     ```bash
     pip install -r requirements.txt
 (Если файла requirements.txt нет, установите вручную: pip install requests python dotenv / If the requirements.txt file is missing, install it manually: pip install requests python dotenv / 如果要求。txt文件丢失，手动安装：pip install requests python dotenv)
+
 3. Для работы скрипта необходим ключ доступа. Зарегестрируйтесь на сайте Calendarific и получите бесплатный API-ключ в личном кабинете. / The script requires an access key. Register on the Calendarific website and get a free API key in your personal account. / 脚本需要访问密钥才能运行。 请在Calendarific网站注册，并在个人中心获取免费的API密钥。
 4. Создайте в корневой папке проекта файл с названием .env и запишите туда ваш ключ в следующем формате: / Create a file named .env in the project’s root folder and write your key there in the following format: / 在项目的根文件夹中创建一个名称为的文件。按以下格式设置并在那里写入您的密钥:
     ```bash
@@ -17,13 +18,13 @@
 ## Как запустить проект? / How to launch? / 怎么启动？
 
 Запустите основной файл скрипта через терминал: / Run the main script file via the terminal: / 通过终端运行主脚本文件：
-    ```bash
+    
     python main.py
 
 Скрипт сделает запрос к API и выведет в консоль список праздников с датами и описанием. / The script will make a request to the API and output a list of holidays with dates and descriptions to the console. / 脚本将向API发送请求，并在控制台中输出一个包含节日日期和说明的列表。
 
 Например: / For example: / 例如：
-    ```bash
+    
     Дата: 21 декабря
     Название праздника: December Solstice
     Описание: Substitute Holiday for New Year Holiday is a substitute holiday in Russia
